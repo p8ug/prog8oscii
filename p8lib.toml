@@ -8,6 +8,7 @@ docs = ["README.md"]
 [targets]
 c64 = ["src/c64", "src"]
 c128 = ["src"]          # (src/c64/oscii_vic.p8 is the C64 only: the C128 keeps the VIC-II in shadow registers)
+6502 = ["src"]          # (any 6502 or 65C02 target may carry the font and expand(): its data is 6502 assembler, .byte)
 
 [dependencies]
 args = "p8ug/prog8args"
