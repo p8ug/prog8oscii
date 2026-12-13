@@ -1,0 +1,13 @@
+[package]
+name = "oscii"
+description = "A combination of the C64 OS style font + line drawing. (ASCII+C64OS extras = OSCII)"
+license = "MIT"
+prog8 = "14"             # the oldest version of the language this is written for
+docs = ["README.md"]
+
+[targets]
+c64 = ["src/c64", "src"]
+c128 = ["src"]          # (src/c64/oscii_vic.p8 is the C64 only: the C128 keeps the VIC-II in shadow registers)
+
+[dependencies]
+args = "p8ug/prog8args"
